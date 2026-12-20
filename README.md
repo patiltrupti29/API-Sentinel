@@ -122,6 +122,24 @@ Open the frontend URL in your browser to access API Sentinel.
 5. Monitoring history is maintained for analysis.
 6. The dashboard presents API health, incidents, history, and reliability insights.
 
+## 🤖 AI Development Experience – Code0
+
+During the development of API Sentinel, Code0 was used as an AI-assisted development tool to support debugging and problem-solving. It helped in understanding errors, analyzing possible causes, and identifying appropriate fixes during frontend and backend development.
+
+### Specific Tasks Performed Using Code0
+
+1. **Frontend Error Debugging:** Used Code0 to understand and troubleshoot errors encountered in the React frontend during development.
+
+2. **Backend Error Analysis:** Used Code0 to analyze errors occurring in the Node.js and Express.js backend and understand their possible causes.
+
+3. **Understanding Backend Issues:** Used AI-assisted explanations to understand backend errors and their impact on application functionality.
+
+4. **Troubleshooting and Fixes:** Used Code0 guidance to identify and apply appropriate fixes to frontend and backend issues.
+
+### Learning Experience
+
+Working with Code0 provided practical experience in AI-assisted debugging, error analysis, and troubleshooting. It also helped improve my understanding of frontend-backend interactions and the importance of systematic problem-solving during full-stack application development.
+
 ## 🎯 Project Objective
 
 The objective of API Sentinel is to simplify API reliability monitoring by providing a centralized platform for tracking API availability, identifying failures, maintaining incident records, and understanding monitoring trends.
